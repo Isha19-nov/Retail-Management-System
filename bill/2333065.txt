@@ -1,0 +1,18 @@
+
+		Smart Bazaar
+    Phone No. 98725*****,Ulhasnagar(421003)
+========================================
+Customer Name:isha
+Ph No. :122233567
+Bill No. 2333065  Date: 02/10/2025
+========================================
+Product Name     		QTY    	 Price
+========================================
+Zebronics Computer Speaker		     1    Rs.399.0
+Canon smart Tank All-in-one wifi colour printer		     1    Rs.2299.0
+========================================
+Bill Amount			Rs.2698.0
+Discount			Rs.134.9
+Net pay			Rs.2563.1
+========================================
+

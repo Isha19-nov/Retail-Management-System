@@ -1,0 +1,19 @@
+
+		Smart Bazaar
+    Phone No. 98725*****,Ulhasnagar(421003)
+========================================
+Customer Name:Isha Tandel
+Ph No. :987645322
+Bill No. 21227182  Date: 21/10/2024
+========================================
+Product Name     		QTY    	 Price
+========================================
+Zebronics Computer Speaker		     1    Rs.399.0
+Philips Hair Straightner		     1    Rs.966.0
+Redmi 13 5G mobile phone		     1    Rs.14999.0
+========================================
+Bill Amount			Rs.16364.0
+Discount			Rs.818.2
+Net pay			Rs.15545.8
+========================================
+

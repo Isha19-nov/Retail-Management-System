@@ -1,0 +1,18 @@
+
+		Smart Bazaar
+    Phone No. 98725*****,Ulhasnagar(421003)
+========================================
+Customer Name:Shravani
+Ph No. :1324563789
+Bill No. 2334643  Date: 02/10/2025
+========================================
+Product Name     		QTY    	 Price
+========================================
+Mobile Phone Charging stand		     1    Rs.88.0
+Selfie stick		     1    Rs.379.0
+========================================
+Bill Amount			Rs.467.0
+Discount			Rs.23.35
+Net pay			Rs.443.65
+========================================
+
