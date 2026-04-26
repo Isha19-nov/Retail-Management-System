@@ -85,5 +85,5 @@ python app/main.py
 
 Default Login Credentials (if applicable):
 
-- Username: admin
+- Username: 1
 - Password: admin123
